@@ -1,0 +1,16 @@
+// extensive syntax
+// asi asi asi
+import "usualio";
+
+// if(min_boundry iterator max_boundry)
+// if SYMBOL(LParen) IFEXPRESSION SYMBOL(RParen) SYMBOL({)
+// if IFEXPRESSION SYMBOL({)
+// if(NUMBER SYMBOL(<) IDENTIFIER SYMBOL(<) NUMBER)
+
+
+if(0 < i < 12) { // i is int/i64 by default.
+     LOGGER("You're too young for this ride!");
+} // else
+if i < 18 {
+
+}

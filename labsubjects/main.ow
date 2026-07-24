@@ -1,0 +1,57 @@
+// fizzbuzz 3 5
+// legacy/c-style:
+for(int i=0; i<20; i++) {
+     if(i % 15 == 0) {
+          print("FizzBuzz");
+     } else if(i % 3 == 0) {
+          print("Fizz");
+     } else if(i % 5 == 0) {
+          print("Buzz");
+     } else print("%", i);
+}
+
+void main() {
+     InitWindow(w,h,c"RAYLIB_WINDOW");
+     SetTargetFPS(60);
+     while (!WindowShouldClose()) {
+          BeginDrawing();
+          CleanBackground(RAYWHITE);
+          EndDrawing();
+     }
+     CloseWindow();
+     return 0;
+}
+
+// my own syntax (i think python uses this? idk)
+for(0 < i < 20) { default is i64: ( 0 < i64 i < 20 )
+     if(i % 15 == 0) {
+          print("FizzBuzz");
+     } else if(i % 3 == 0) {
+          print("Fizz");
+     } else if(i % 5 == 0) {
+          print("Buzz");
+     } else print("%", i);
+}
+
+// jai-inspired syntax. it and it_index is i.
+for 0..20 {
+     if i % 15 == 0 {
+          print("FizzBuzz")
+     } else if i % 3 == 0 {
+          print("Fizz");
+     } else if i % 5 == 0 {
+          print("Buzz");
+     } else print("%", i);
+}
+
+main :: () {
+     InitWindow(w,h,c"RAYLIB_WINDOW");
+     defer CloseWindow();
+     SetTargetFPS(60);
+     while !WindowShouldClose() {
+          BeginDrawing();
+          defer EndDrawing();
+          CleanBackground(RAYWHITE);
+     }
+     return 0;
+}
