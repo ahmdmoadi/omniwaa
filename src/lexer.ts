@@ -37,7 +37,7 @@ export function tokenize(s: string) {
 
           // skip spaces, tabs
           if(/[ \t]/.test(c)) {
-               i++;
+               i++; char++;
                continue;
           }
 
@@ -228,7 +228,7 @@ export function tokenize(s: string) {
                char
           });
 
-          i++;
+          i++; char++;
      }
 
      return tokens;
